@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="IntroSort.Core/IntroSort.Core.csproj" />
+  <Project Path="IntroSort.ConsoleApp/IntroSort.ConsoleApp.csproj" />
+  <Project Path="IntroSort.WinForms/IntroSort.WinForms.csproj" />
+</Solution>
